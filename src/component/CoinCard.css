@@ -1,0 +1,17 @@
+.CoinCard-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  box-sizing: border-box;
+  width: 1300px;
+}
+
+.CoinCard-item-wrapper {
+  width: 10%;
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-left: 1px solid black;
+}
